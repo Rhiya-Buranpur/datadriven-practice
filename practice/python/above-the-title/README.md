@@ -2,7 +2,7 @@
 
 *Some names carry a genre. Total the box office behind them.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/above_the_title)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/above_the_title)
 
 ## How it went
 
