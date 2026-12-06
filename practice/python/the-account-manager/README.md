@@ -2,7 +2,7 @@
 
 *Deposits, withdrawals, and a ledger you can walk back.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_account_manager)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_account_manager)
 
 ## How it went
 
