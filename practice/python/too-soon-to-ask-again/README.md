@@ -1,8 +1,8 @@
-# The Throttle Ceiling
+# Too Soon to Ask Again
 
-*Too many requests in too short a timeframe. Throttle it.*
+*Only the yeses count against you*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_throttle_ceiling)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/too_soon_to_ask_again)
 
 ## How it went
 
