@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yash-belekar), committed h
 |---|---|---|---|
 | [Small Bites Only](./practice/python/small-bites-only) | Python | Medium | 2026-10-14 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-10-13 |
-| [The Throttle Wall](./practice/python/the-throttle-wall) | Python | Hard | 2026-10-06 |
+| [Wearing Out the Welcome](./practice/python/wearing-out-the-welcome) | Python | Hard | 2026-10-06 |
 | [Too Soon to Ask Again](./practice/python/too-soon-to-ask-again) | Python | Medium | 2026-10-05 |
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-10-04 |
 | [As If Nothing Happened](./practice/python/as-if-nothing-happened) | Python | Medium | 2026-10-04 |
