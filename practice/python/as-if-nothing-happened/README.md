@@ -1,8 +1,8 @@
-# The Account Manager
+# As If Nothing Happened
 
-*Deposits, withdrawals, and a ledger you can walk back.*
+*One withdrawal can't be taken back*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_account_manager)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/as_if_nothing_happened)
 
 ## How it went
 
