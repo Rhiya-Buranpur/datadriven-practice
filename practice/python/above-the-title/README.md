@@ -1,6 +1,6 @@
 # Above the Title
 
-*Some names carry a genre. Total the box office behind them.*
+*Some stars only sell bad movies*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/above_the_title)
 
